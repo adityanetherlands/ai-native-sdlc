@@ -85,7 +85,8 @@ jobs:
         run: |
           supabase functions deploy ask \
             --project-ref ${{ secrets.SUPABASE_PROJECT_REF }} \
-            --no-verify-jwt
+            --no-verify-jwt \
+            --yes
 
       - name: Deploy ask-org Edge Function (AI Org essay page)
         env:
@@ -93,4 +94,5 @@ jobs:
         run: |
           supabase functions deploy ask-org \
             --project-ref ${{ secrets.SUPABASE_PROJECT_REF }} \
-            --no-verify-jwt
+            --no-verify-jwt \
+            --yes
