@@ -18,6 +18,7 @@ import { corpus } from './corpus.ts';
 type ChunkRow = { section_id: string; title: string; text: string };
 
 const DEFAULT_ORIGINS = [
+  'https://blogs.vibetribe.studio',
   'https://vibetribe.design',
   'https://www.vibetribe.design',
   'https://ai-native-sdlc-ten.vercel.app',
