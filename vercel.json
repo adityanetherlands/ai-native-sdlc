@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/:path*", "destination": "https://blogs.vibetribe.studio/:path*", "permanent": true }
+  ]
+}
